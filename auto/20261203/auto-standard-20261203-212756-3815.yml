@@ -1,0 +1,12 @@
+# Generated: 2026-12-03 21:27:56
+environment: development
+
+service:
+  name: cjwbexlo
+  port: 3081
+  replicas: 2
+
+settings:
+  debug: true
+  timeout: 51
+  quality: standard
