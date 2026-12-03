@@ -1,0 +1,13 @@
+# Generated: 2026-12-03 20:27:46
+environment: staging
+
+service:
+  name: krqwpjno
+  port: 3503
+  replicas: 1
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 34
+  quality: buggy
