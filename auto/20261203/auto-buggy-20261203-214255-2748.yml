@@ -1,0 +1,13 @@
+# Generated: 2026-12-03 21:42:55
+environment: production
+
+service:
+  name: gmsvplac
+  port: 3942
+  replicas: 4
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 45
+  quality: buggy
