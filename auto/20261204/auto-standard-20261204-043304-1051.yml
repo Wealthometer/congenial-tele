@@ -1,0 +1,12 @@
+# Generated: 2026-12-04 04:33:04
+environment: staging
+
+service:
+  name: chjpxwra
+  port: 3886
+  replicas: 2
+
+settings:
+  debug: true
+  timeout: 27
+  quality: standard
