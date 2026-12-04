@@ -1,0 +1,12 @@
+# Generated: 2026-12-04 05:41:22
+environment: development
+
+service:
+  name: owtqsjhi
+  port: 3746
+  replicas: 4
+
+settings:
+  debug: true
+  timeout: 39
+  quality: standard
