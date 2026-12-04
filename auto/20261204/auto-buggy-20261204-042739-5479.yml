@@ -1,0 +1,13 @@
+# Generated: 2026-12-04 04:27:39
+environment: staging
+
+service:
+  name: mednhsjz
+  port: 3557
+  replicas: 4
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 59
+  quality: buggy
