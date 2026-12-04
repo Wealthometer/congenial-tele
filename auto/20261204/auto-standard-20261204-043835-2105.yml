@@ -1,0 +1,12 @@
+# Generated: 2026-12-04 04:38:35
+environment: development
+
+service:
+  name: wmvcphen
+  port: 3707
+  replicas: 2
+
+settings:
+  debug: true
+  timeout: 35
+  quality: standard
