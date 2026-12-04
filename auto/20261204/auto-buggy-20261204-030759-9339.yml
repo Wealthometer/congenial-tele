@@ -1,0 +1,13 @@
+# Generated: 2026-12-04 03:07:59
+environment: development
+
+service:
+  name: akvdjsfq
+  port: 3665
+  replicas: 1
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 41
+  quality: buggy
