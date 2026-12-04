@@ -1,0 +1,12 @@
+# Generated: 2026-12-04 05:33:26
+environment: production
+
+service:
+  name: shraucmq
+  port: 3583
+  replicas: 2
+
+settings:
+  debug: false
+  timeout: 49
+  quality: standard
