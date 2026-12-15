@@ -1,0 +1,6 @@
+{
+    "id": 433,
+    "timestamp": "2026-12-15T14:42:39",
+    "data": "PJMIxHTvCQsfYSGeVaZR",
+    "value": 91
+}
